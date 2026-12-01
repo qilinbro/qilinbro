@@ -129,6 +129,7 @@
 - [msg-manager](https://github.com/qilinbro/msg-manager) · Go
 - [ai-companion-screen](https://github.com/qilinbro/ai-companion-screen) · TypeScript
 - [codex-theme-and-pet](https://github.com/qilinbro/codex-theme-and-pet) · Mixed / Notes
+- [kirinbang](https://github.com/qilinbro/kirinbang) · TypeScript
 - [assignment](https://github.com/qilinbro/assignment) · TypeScript
 - [qilinbro.github.io](https://github.com/qilinbro/qilinbro.github.io) · HTML
 - [game-friend](https://github.com/qilinbro/game-friend) · TypeScript
